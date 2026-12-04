@@ -1,0 +1,55 @@
+name: fujui
+options:
+  bundleIdPrefix: dev.fujui
+  deploymentTarget:
+    macOS: "15.0"
+packages:
+  FujiKit:
+    url: https://github.com/maam00/fujikit.git
+    revision: 114c619ada6543d0ee6f701762207d8ce04f544f
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGN_STYLE: Manual
+    GENERATE_INFOPLIST_FILE: YES
+    MACOSX_DEPLOYMENT_TARGET: "15.0"
+targets:
+  fujui:
+    type: application
+    platform: macOS
+    sources: [fujui]
+    dependencies:
+      - package: FujiKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.fujui.app
+        INFOPLIST_KEY_CFBundleDisplayName: fujui
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.photography
+        ENABLE_APP_SANDBOX: YES
+        SWIFT_EMIT_LOC_STRINGS: YES
+  fujuiTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: [fujuiTests]
+    dependencies:
+      - target: fujui
+  fujuiUITests:
+    type: bundle.ui-testing
+    platform: macOS
+    sources: [fujuiUITests]
+    dependencies:
+      - target: fujui
+schemes:
+  fujui:
+    build:
+      targets:
+        fujui: all
+    test:
+      targets: [fujuiTests]
+  fujui-UI:
+    build:
+      targets:
+        fujui: all
+    test:
+      targets: [fujuiUITests]

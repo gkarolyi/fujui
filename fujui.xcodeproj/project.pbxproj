@@ -1,0 +1,544 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09BAB40DAADB3ABE65179BAA /* RecipeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4807E1A8420366563EB06A8 /* RecipeStore.swift */; };
+		2D194A412EDFE6274444462B /* RecipeEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F330F754A91CDC9BB76D4437 /* RecipeEditor.swift */; };
+		4464BDC3279AB147EF11D73B /* RecipeStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B07A521718EC12609886966 /* RecipeStoreTests.swift */; };
+		55CB71BA152CE6293A496A39 /* FujiKit in Frameworks */ = {isa = PBXBuildFile; productRef = 192FFCEC2CD25012C0386FE1 /* FujiKit */; };
+		8F9BA2D44F54F3A955B1BE27 /* ComparisonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A4D8CF57B4B3E243F16AAF8 /* ComparisonView.swift */; };
+		E0E058B319CCCC6C281BBEFD /* FujuiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90EB824694054092D891274E /* FujuiApp.swift */; };
+		ED22C23C2556C853A02D00D6 /* ComparisonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E4BD1B67BA8D5C9236E8F6C /* ComparisonTests.swift */; };
+		EFD7D39337859C778F34CCB9 /* SlotLayouts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91C6F3DA9EFB75C1218CDA51 /* SlotLayouts.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		24A9DB53343E2752928E79CC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2604033335FC8C84717E462B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 63F277B168C368AEB52627D7;
+			remoteInfo = fujui;
+		};
+		966200EE461CAFFE84C070FD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2604033335FC8C84717E462B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 63F277B168C368AEB52627D7;
+			remoteInfo = fujui;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		25B6487D4B9996A0C27F6616 /* fujuiTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = fujuiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2A4D8CF57B4B3E243F16AAF8 /* ComparisonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComparisonView.swift; sourceTree = "<group>"; };
+		4B07A521718EC12609886966 /* RecipeStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeStoreTests.swift; sourceTree = "<group>"; };
+		50621DA66AF8B76C9D7B758B /* fujui.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = fujui.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		601325C425562FAE0FE7179F /* fujuiUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = fujuiUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8E4BD1B67BA8D5C9236E8F6C /* ComparisonTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComparisonTests.swift; sourceTree = "<group>"; };
+		90EB824694054092D891274E /* FujuiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FujuiApp.swift; sourceTree = "<group>"; };
+		91C6F3DA9EFB75C1218CDA51 /* SlotLayouts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlotLayouts.swift; sourceTree = "<group>"; };
+		F330F754A91CDC9BB76D4437 /* RecipeEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeEditor.swift; sourceTree = "<group>"; };
+		F4807E1A8420366563EB06A8 /* RecipeStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6E08F0C887F01BA9F78CF187 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55CB71BA152CE6293A496A39 /* FujiKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1BA591AE86C15397423C785D /* fujuiUITests */ = {
+			isa = PBXGroup;
+			children = (
+				8E4BD1B67BA8D5C9236E8F6C /* ComparisonTests.swift */,
+			);
+			path = fujuiUITests;
+			sourceTree = "<group>";
+		};
+		7568FEDF68931C51B71C86AF = {
+			isa = PBXGroup;
+			children = (
+				A88521A3EEAB4F658C1ABDDE /* fujui */,
+				A976C52976346B7E2F21848F /* fujuiTests */,
+				1BA591AE86C15397423C785D /* fujuiUITests */,
+				81684B04E91E82F27BFA4993 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		81684B04E91E82F27BFA4993 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				50621DA66AF8B76C9D7B758B /* fujui.app */,
+				25B6487D4B9996A0C27F6616 /* fujuiTests.xctest */,
+				601325C425562FAE0FE7179F /* fujuiUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A88521A3EEAB4F658C1ABDDE /* fujui */ = {
+			isa = PBXGroup;
+			children = (
+				2A4D8CF57B4B3E243F16AAF8 /* ComparisonView.swift */,
+				90EB824694054092D891274E /* FujuiApp.swift */,
+				F330F754A91CDC9BB76D4437 /* RecipeEditor.swift */,
+				F4807E1A8420366563EB06A8 /* RecipeStore.swift */,
+				91C6F3DA9EFB75C1218CDA51 /* SlotLayouts.swift */,
+			);
+			path = fujui;
+			sourceTree = "<group>";
+		};
+		A976C52976346B7E2F21848F /* fujuiTests */ = {
+			isa = PBXGroup;
+			children = (
+				4B07A521718EC12609886966 /* RecipeStoreTests.swift */,
+			);
+			path = fujuiTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		63F277B168C368AEB52627D7 /* fujui */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2C079B523B47C47416C17E13 /* Build configuration list for PBXNativeTarget "fujui" */;
+			buildPhases = (
+				68C64B1F066E5FEDC17B31B6 /* Sources */,
+				6E08F0C887F01BA9F78CF187 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = fujui;
+			packageProductDependencies = (
+				192FFCEC2CD25012C0386FE1 /* FujiKit */,
+			);
+			productName = fujui;
+			productReference = 50621DA66AF8B76C9D7B758B /* fujui.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C47B5DA1D30326D8A40E9AC7 /* fujuiUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 67E8441313149354132BBD81 /* Build configuration list for PBXNativeTarget "fujuiUITests" */;
+			buildPhases = (
+				50F22995C8CCDBF38F62CBBC /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				65CEE7433A53D1A45CA4B511 /* PBXTargetDependency */,
+			);
+			name = fujuiUITests;
+			packageProductDependencies = (
+			);
+			productName = fujuiUITests;
+			productReference = 601325C425562FAE0FE7179F /* fujuiUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		D64E4B08FFB0D2357C5DA43C /* fujuiTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C95D71356BADE6166ACC5F1B /* Build configuration list for PBXNativeTarget "fujuiTests" */;
+			buildPhases = (
+				6ABB93B3301888AFC4045237 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8E7D513EED041F013B023406 /* PBXTargetDependency */,
+			);
+			name = fujuiTests;
+			packageProductDependencies = (
+			);
+			productName = fujuiTests;
+			productReference = 25B6487D4B9996A0C27F6616 /* fujuiTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2604033335FC8C84717E462B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					63F277B168C368AEB52627D7 = {
+						ProvisioningStyle = Manual;
+					};
+					C47B5DA1D30326D8A40E9AC7 = {
+						ProvisioningStyle = Manual;
+						TestTargetID = 63F277B168C368AEB52627D7;
+					};
+					D64E4B08FFB0D2357C5DA43C = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 70DC214000FB520DDE5BA3E4 /* Build configuration list for PBXProject "fujui" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7568FEDF68931C51B71C86AF;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				02ADF44D683625BBD36D8865 /* XCRemoteSwiftPackageReference "fujikit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 81684B04E91E82F27BFA4993 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				63F277B168C368AEB52627D7 /* fujui */,
+				D64E4B08FFB0D2357C5DA43C /* fujuiTests */,
+				C47B5DA1D30326D8A40E9AC7 /* fujuiUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		50F22995C8CCDBF38F62CBBC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ED22C23C2556C853A02D00D6 /* ComparisonTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		68C64B1F066E5FEDC17B31B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8F9BA2D44F54F3A955B1BE27 /* ComparisonView.swift in Sources */,
+				E0E058B319CCCC6C281BBEFD /* FujuiApp.swift in Sources */,
+				2D194A412EDFE6274444462B /* RecipeEditor.swift in Sources */,
+				09BAB40DAADB3ABE65179BAA /* RecipeStore.swift in Sources */,
+				EFD7D39337859C778F34CCB9 /* SlotLayouts.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ABB93B3301888AFC4045237 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4464BDC3279AB147EF11D73B /* RecipeStoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		65CEE7433A53D1A45CA4B511 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 63F277B168C368AEB52627D7 /* fujui */;
+			targetProxy = 966200EE461CAFFE84C070FD /* PBXContainerItemProxy */;
+		};
+		8E7D513EED041F013B023406 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 63F277B168C368AEB52627D7 /* fujui */;
+			targetProxy = 24A9DB53343E2752928E79CC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0B96D2676EBD12D623BA2A71 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.fujui.fujuiTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/fujui.app/Contents/MacOS/fujui";
+			};
+			name = Debug;
+		};
+		0D2ADE54B79C857ED54076EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		1D487B05652B5A97EF799D86 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.fujui.fujuiUITests;
+				SDKROOT = macosx;
+				TEST_TARGET_NAME = fujui;
+			};
+			name = Debug;
+		};
+		25697E93FEEA69231E1A7067 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = fujui;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.fujui.app;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		8AC5957C1A6425A9D562E280 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.fujui.fujuiUITests;
+				SDKROOT = macosx;
+				TEST_TARGET_NAME = fujui;
+			};
+			name = Release;
+		};
+		912330FCC46230D2B424FC68 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		A2E1DD976809A06F898FEFC9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = fujui;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.fujui.app;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		D38063919EF5386714EAA8CC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.fujui.fujuiTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/fujui.app/Contents/MacOS/fujui";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2C079B523B47C47416C17E13 /* Build configuration list for PBXNativeTarget "fujui" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2E1DD976809A06F898FEFC9 /* Debug */,
+				25697E93FEEA69231E1A7067 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		67E8441313149354132BBD81 /* Build configuration list for PBXNativeTarget "fujuiUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1D487B05652B5A97EF799D86 /* Debug */,
+				8AC5957C1A6425A9D562E280 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		70DC214000FB520DDE5BA3E4 /* Build configuration list for PBXProject "fujui" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				912330FCC46230D2B424FC68 /* Debug */,
+				0D2ADE54B79C857ED54076EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C95D71356BADE6166ACC5F1B /* Build configuration list for PBXNativeTarget "fujuiTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0B96D2676EBD12D623BA2A71 /* Debug */,
+				D38063919EF5386714EAA8CC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		02ADF44D683625BBD36D8865 /* XCRemoteSwiftPackageReference "fujikit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/maam00/fujikit.git";
+			requirement = {
+				kind = revision;
+				revision = 114c619ada6543d0ee6f701762207d8ce04f544f;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		192FFCEC2CD25012C0386FE1 /* FujiKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 02ADF44D683625BBD36D8865 /* XCRemoteSwiftPackageReference "fujikit" */;
+			productName = FujiKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 2604033335FC8C84717E462B /* Project object */;
+}

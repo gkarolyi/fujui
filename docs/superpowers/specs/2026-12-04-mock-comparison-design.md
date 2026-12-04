@@ -13,6 +13,9 @@ B: adaptive recipe-card library above the same editor. No duplicate recipe colle
 An unobtrusive A/B segmented control is the comparison shell, not a product feature commitment.
 At 1000×760 and 680×760, controls must stay reachable, text wrap, and recipe details scroll. No modal review: inline comparison retains context and avoids focus jumping to a new window.
 
-## Implementation and verification
+## Scope update
+The user subsequently requested no visual tests for now. Native UI execution, screenshot/recording delivery and normal/narrow visual inspection are deferred. Keep the UI tests authored and compile-checked in a separate opt-in scheme; run only builds and non-visual unit tests by default.
+
+## Implementation and verification (original target; visual portion deferred)
 FujiKit SPM dependency pinned to a revision and resolved lockfile committed. Use FujiKit Recipe and FilmSimulation directly, without constructing any transport. XcodeGen defines app, unit tests and XCUITests. Make targets wrap xcodebuild build/test and mock launch with variant/width arguments.
 Unit tests compare all seven originals before and after cancellation. XCUITest selects C3, changes simulation, reviews before/after, cancels, navigates away/back, and checks original values for both variants at both widths. Native window screenshots attached at each stage and exported as a labeled frame sequence. A variant-switch test checks preservation of draft and selection. Inspect captured pixels and correct observed issues before delivery.
