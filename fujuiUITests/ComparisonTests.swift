@@ -16,12 +16,12 @@ final class ComparisonTests: XCTestCase {
 
     private func assertContext(_ app: XCUIApplication, dirty: Bool) {
         XCTAssertTrue(app.staticTexts["C3 · Everyday"].exists)
-        XCTAssertTrue(app.staticTexts[dirty ? "Unsaved changes" : "Original recipe · No changes"].exists)
+        XCTAssertTrue(app.staticTexts[dirty ? "Unsaved changes" : "No unsaved changes"].exists)
     }
 
     private func exercise(variant: String, width: Int) {
         let app = XCUIApplication()
-        app.launchArguments = ["--mock", "--variant", variant, "--width", String(width)]
+        app.launchArguments = ["--mock", "--compare-layouts", "--variant", variant, "--width", String(width)]
         app.launch()
         XCTAssertTrue(app.buttons["slot-3"].waitForExistence(timeout: 10))
         app.buttons["slot-3"].click()
@@ -57,7 +57,7 @@ final class ComparisonTests: XCTestCase {
 
     func testSwitchingVariantPreservesReviewAndCancellation() {
         let app = XCUIApplication()
-        app.launchArguments = ["--mock", "--variant", "A", "--width", "1000"]
+        app.launchArguments = ["--mock", "--compare-layouts", "--variant", "A", "--width", "1000"]
         app.launch()
         app.buttons["slot-3"].click()
         app.popUpButtons["film-simulation"].click()

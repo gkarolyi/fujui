@@ -10,7 +10,10 @@
 		09BAB40DAADB3ABE65179BAA /* RecipeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4807E1A8420366563EB06A8 /* RecipeStore.swift */; };
 		2D194A412EDFE6274444462B /* RecipeEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F330F754A91CDC9BB76D4437 /* RecipeEditor.swift */; };
 		4464BDC3279AB147EF11D73B /* RecipeStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B07A521718EC12609886966 /* RecipeStoreTests.swift */; };
+		50C3F663AB8D92B2A162D47D /* CameraRehearsalTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0682E3601DDE8745B5E4B4 /* CameraRehearsalTests.swift */; };
 		55CB71BA152CE6293A496A39 /* FujiKit in Frameworks */ = {isa = PBXBuildFile; productRef = 192FFCEC2CD25012C0386FE1 /* FujiKit */; };
+		66366B10299119C4E1F0D14D /* CameraConnectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893190AA9D4ECD20D13B5B1A /* CameraConnectionView.swift */; };
+		85ABD9D865FCA42F5DAF461C /* CameraRehearsal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 444496A5B01A71FB7CE4860E /* CameraRehearsal.swift */; };
 		8F9BA2D44F54F3A955B1BE27 /* ComparisonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A4D8CF57B4B3E243F16AAF8 /* ComparisonView.swift */; };
 		E0E058B319CCCC6C281BBEFD /* FujuiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90EB824694054092D891274E /* FujuiApp.swift */; };
 		ED22C23C2556C853A02D00D6 /* ComparisonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E4BD1B67BA8D5C9236E8F6C /* ComparisonTests.swift */; };
@@ -37,9 +40,12 @@
 /* Begin PBXFileReference section */
 		25B6487D4B9996A0C27F6616 /* fujuiTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = fujuiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		2A4D8CF57B4B3E243F16AAF8 /* ComparisonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComparisonView.swift; sourceTree = "<group>"; };
+		444496A5B01A71FB7CE4860E /* CameraRehearsal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraRehearsal.swift; sourceTree = "<group>"; };
 		4B07A521718EC12609886966 /* RecipeStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeStoreTests.swift; sourceTree = "<group>"; };
 		50621DA66AF8B76C9D7B758B /* fujui.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = fujui.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		601325C425562FAE0FE7179F /* fujuiUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = fujuiUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		893190AA9D4ECD20D13B5B1A /* CameraConnectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraConnectionView.swift; sourceTree = "<group>"; };
+		8B0682E3601DDE8745B5E4B4 /* CameraRehearsalTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraRehearsalTests.swift; sourceTree = "<group>"; };
 		8E4BD1B67BA8D5C9236E8F6C /* ComparisonTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComparisonTests.swift; sourceTree = "<group>"; };
 		90EB824694054092D891274E /* FujuiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FujuiApp.swift; sourceTree = "<group>"; };
 		91C6F3DA9EFB75C1218CDA51 /* SlotLayouts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlotLayouts.swift; sourceTree = "<group>"; };
@@ -90,6 +96,8 @@
 		A88521A3EEAB4F658C1ABDDE /* fujui */ = {
 			isa = PBXGroup;
 			children = (
+				893190AA9D4ECD20D13B5B1A /* CameraConnectionView.swift */,
+				444496A5B01A71FB7CE4860E /* CameraRehearsal.swift */,
 				2A4D8CF57B4B3E243F16AAF8 /* ComparisonView.swift */,
 				90EB824694054092D891274E /* FujuiApp.swift */,
 				F330F754A91CDC9BB76D4437 /* RecipeEditor.swift */,
@@ -102,6 +110,7 @@
 		A976C52976346B7E2F21848F /* fujuiTests */ = {
 			isa = PBXGroup;
 			children = (
+				8B0682E3601DDE8745B5E4B4 /* CameraRehearsalTests.swift */,
 				4B07A521718EC12609886966 /* RecipeStoreTests.swift */,
 			);
 			path = fujuiTests;
@@ -223,6 +232,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				66366B10299119C4E1F0D14D /* CameraConnectionView.swift in Sources */,
+				85ABD9D865FCA42F5DAF461C /* CameraRehearsal.swift in Sources */,
 				8F9BA2D44F54F3A955B1BE27 /* ComparisonView.swift in Sources */,
 				E0E058B319CCCC6C281BBEFD /* FujuiApp.swift in Sources */,
 				2D194A412EDFE6274444462B /* RecipeEditor.swift in Sources */,
@@ -235,6 +246,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				50C3F663AB8D92B2A162D47D /* CameraRehearsalTests.swift in Sources */,
 				4464BDC3279AB147EF11D73B /* RecipeStoreTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

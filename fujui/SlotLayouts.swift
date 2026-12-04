@@ -14,7 +14,7 @@ struct SlotSidebar: View {
                 SlotButton(store: store, index: index, isCard: false)
             }
             Spacer(minLength: 12)
-            Text("7 illustrative recipes\nChanges stay on this Mac.")
+            Text("7 seeded recipes\nSimulated camera only.")
                 .font(.caption)
                 .foregroundStyle(.secondary)
                 .padding(12)
@@ -68,6 +68,10 @@ private struct SlotButton: View {
                     Text(store.recipes[index].filmSim.rawValue)
                         .font(.caption)
                         .foregroundStyle(.secondary)
+                    if store.unverifiedSlots.contains(index + 1) {
+                        Label("Unverified", systemImage: "exclamationmark.triangle")
+                            .font(.caption2).foregroundStyle(.orange)
+                    }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
             }
@@ -82,7 +86,7 @@ private struct SlotButton: View {
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
-        .disabled(store.isDirty)
+        .disabled(store.isDirty || store.isBusy)
         .accessibilityIdentifier("slot-\(index + 1)")
         .accessibilityLabel("C\(index + 1), \(store.recipes[index].name), \(store.recipes[index].filmSim.rawValue)")
         .accessibilityAddTraits(isSelected ? .isSelected : [])

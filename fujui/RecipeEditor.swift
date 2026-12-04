@@ -12,10 +12,14 @@ struct RecipeEditor: View {
                 Text(store.slotTitle)
                     .font(.title2.weight(.semibold))
                     .accessibilityAddTraits(.isHeader)
-                Label(store.isDirty ? "Unsaved changes" : "Original recipe · No changes",
-                      systemImage: store.isDirty ? "circle.fill" : "checkmark.circle")
+                Label(store.isDirty ? "Unsaved changes" : "No unsaved changes",
+                      systemImage: store.isDirty ? "circle.fill" : "minus.circle")
                     .font(.callout)
                     .foregroundStyle(store.isDirty ? Color.orange : Color.secondary)
+                if store.unverifiedSlots.contains(store.selectedIndex + 1) {
+                    Label("Camera state unverified · Showing last confirmed recipe", systemImage: "exclamationmark.triangle")
+                        .font(.caption).foregroundStyle(.orange)
+                }
             }
             .padding(.horizontal, 24)
             .padding(.vertical, 18)
@@ -23,6 +27,7 @@ struct RecipeEditor: View {
             Divider()
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
+                    operationFeedback
                     if store.isReviewing {
                         review
                     } else {
@@ -37,10 +42,11 @@ struct RecipeEditor: View {
                             .pickerStyle(.menu)
                             .accessibilityIdentifier("film-simulation")
                             .focused($focus, equals: .simulation)
+                            .disabled(store.isBusy)
                         }
                     }
                     VStack(alignment: .leading, spacing: 10) {
-                        Text(store.isReviewing ? "Everything else stays the same" : "Recipe settings")
+                        Text(store.isReviewing ? "Other requested settings (unchanged)" : "Recipe settings")
                             .font(.headline)
                         Text(details)
                             .font(.callout.monospacedDigit())
@@ -58,12 +64,12 @@ struct RecipeEditor: View {
             }
             Divider()
             VStack(alignment: .leading, spacing: 10) {
-                Text(store.isDirty ? "Draft only. Cancel to return to the original recipe." : "Choose a film simulation to compare a change.")
+                Text(footerMessage)
                     .font(.caption).foregroundStyle(.secondary)
                 HStack {
                     Button("Cancel", action: cancel)
                         .accessibilityIdentifier("cancel-changes")
-                        .disabled(!store.isDirty)
+                        .disabled(!store.isDirty || store.isBusy)
                         .keyboardShortcut(.cancelAction)
                         .focused($focus, equals: .cancel)
                     Spacer()
@@ -72,13 +78,23 @@ struct RecipeEditor: View {
                             store.isReviewing = false
                             focus = .simulation
                         }
+                        .disabled(store.isBusy)
+                        Button("Apply to simulator") {
+                            Task {
+                                await store.apply()
+                                if !store.isReviewing { focus = .simulation }
+                            }
+                        }
+                        .buttonStyle(.borderedProminent)
+                        .disabled(!store.canApply)
+                        .accessibilityIdentifier("apply-to-simulator")
                     } else {
                         Button("Review change") {
                             store.isReviewing = true
                             focus = .cancel
                         }
                         .buttonStyle(.borderedProminent)
-                        .disabled(!store.isDirty)
+                        .disabled(!store.isDirty || store.isBusy)
                         .accessibilityIdentifier("review-changes")
                     }
                 }
@@ -88,6 +104,42 @@ struct RecipeEditor: View {
             .padding(.vertical, 14)
         }
         .background(.background)
+    }
+
+    private var footerMessage: String {
+        if case .applying(let slot) = store.operation { return "Applying C\(slot) to simulator…" }
+        if store.unverifiedSlots.contains(store.selectedIndex + 1) {
+            return "Cancel discards the local draft only; it does not undo camera changes."
+        }
+        if store.isReviewing && store.connection != .connected {
+            return "Connect the simulator to apply. Your draft stays local until then."
+        }
+        return store.isDirty ? "Cancel discards this local draft. Apply changes only the simulated slot." : "Choose a film simulation to compare a change."
+    }
+
+    @ViewBuilder
+    private var operationFeedback: some View {
+        switch store.operation {
+        case .applying(let slot):
+            ProgressView("Applying C\(slot)…").controlSize(.small)
+        case .confirmed(let slot) where slot == store.selectedIndex + 1 && !store.isDirty:
+            Label("C\(slot) confirmed by simulator", systemImage: "checkmark.circle")
+                .font(.callout).foregroundStyle(.green)
+        case .partial(let slot, let details) where slot == store.selectedIndex + 1:
+            VStack(alignment: .leading, spacing: 4) {
+                Text("C\(slot) apply was only partially confirmed.").fontWeight(.semibold)
+                Text(details.joined(separator: "\n"))
+            }
+            .font(.callout).foregroundStyle(.orange)
+        case .failed(let slot, let message) where slot == store.selectedIndex + 1:
+            VStack(alignment: .leading, spacing: 4) {
+                Text("C\(slot) apply failed. Camera contents are unverified.").fontWeight(.semibold)
+                Text(message)
+            }
+            .font(.callout).foregroundStyle(.red)
+        default:
+            EmptyView()
+        }
     }
 
     private var review: some View {
@@ -100,7 +152,7 @@ struct RecipeEditor: View {
             Text("Film simulation").font(.callout.weight(.medium))
             HStack(alignment: .top, spacing: 12) {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text("BEFORE · ORIGINAL").font(.caption2.weight(.semibold)).foregroundStyle(.secondary)
+                    Text("BEFORE · LAST CONFIRMED").font(.caption2.weight(.semibold)).foregroundStyle(.secondary)
                     Text(store.original.filmSim.rawValue)
                         .font(.title3.weight(.medium))
                         .accessibilityIdentifier("before-simulation")

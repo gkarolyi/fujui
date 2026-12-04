@@ -3,6 +3,7 @@ SCHEME ?= fujui
 XCODEBUILD = xcodebuild -project fujui.xcodeproj -scheme $(SCHEME) -destination 'platform=macOS' -derivedDataPath .build/DerivedData
 VARIANT ?= A
 WIDTH ?= 1000
+COMPARE ?= 0
 RESULT ?= .build/TestResults-$(shell date +%Y%m%d-%H%M%S).xcresult
 
 .PHONY: generate build launch test unit ui-test evidence
@@ -14,7 +15,7 @@ build:
 	$(XCODEBUILD) build
 
 launch: build
-	open -n .build/DerivedData/Build/Products/Debug/fujui.app --args --mock --variant $(VARIANT) --width $(WIDTH)
+	open -n .build/DerivedData/Build/Products/Debug/fujui.app --args --mock --variant $(VARIANT) --width $(WIDTH) $(if $(filter 1,$(COMPARE)),--compare-layouts,)
 
 test:
 	$(XCODEBUILD) test -only-testing:fujuiTests -resultBundlePath $(RESULT) -parallel-testing-enabled NO

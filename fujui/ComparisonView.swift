@@ -2,6 +2,7 @@ import SwiftUI
 
 struct ComparisonView: View {
     @Bindable var store: RecipeStore
+    var showsComparison = false
 
     var body: some View {
         VStack(spacing: 0) {
@@ -9,27 +10,19 @@ struct ComparisonView: View {
                 Label("fujui", systemImage: "camera.aperture")
                     .font(.title2.weight(.semibold))
                 Spacer()
-                Picker("Layout comparison", selection: $store.variant) {
-                    Text("A · Slots").tag(LayoutVariant.sidebar)
-                    Text("B · Library").tag(LayoutVariant.library)
+                if showsComparison {
+                    Picker("Layout comparison", selection: $store.variant) {
+                        Text("A · Slots").tag(LayoutVariant.sidebar)
+                        Text("B · Library").tag(LayoutVariant.library)
+                    }
+                    .pickerStyle(.segmented)
+                    .frame(width: 240)
                 }
-                .pickerStyle(.segmented)
-                .frame(width: 240)
             }
             .padding(.horizontal, 24)
             .padding(.vertical, 16)
 
-            HStack(spacing: 8) {
-                Image(systemName: "shield.lefthalf.filled")
-                Text("Mock workspace").fontWeight(.semibold)
-                Text("·  No camera connected or accessed")
-                    .foregroundStyle(.secondary)
-                Spacer(minLength: 0)
-            }
-            .font(.callout)
-            .padding(.horizontal, 24)
-            .padding(.vertical, 10)
-            .background(.quaternary.opacity(0.5))
+            CameraConnectionView(store: store)
             Divider()
 
             let layout = store.variant == .sidebar
